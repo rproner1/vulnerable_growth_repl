@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+build/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.cache/
+*.ipynb
+.github/copilot-instructions.md
+CLAUDE.md
+
+# Paper (copyrighted, do not push)
+*.pdf
+Vulnerable Growth.md
+provided_replication_folder/
+
+# Data
+*.csv
+*.parquet
+*.xlsx
+*.zip
+
+# Figures
+*.png
+*.jpg
+
+# Output logs
+*.out
+*.err
+*.log
